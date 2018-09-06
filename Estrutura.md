@@ -1,0 +1,23 @@
+
+fi-admin/
+         config/
+         1-_trata_insumo/
+                  scripts/
+                  data/
+                  isos_particionados/
+                  original/
+                  outs
+                  tabs
+                  wrk
+         DeDup/
+                  scripts/
+                  data/
+                  concatenado/
+                  outs
+                  tabs
+                  wrk
+         ChecaFonte/
+                  scripts/
+                  outs
+                  tabs
+                  wrk
