@@ -7,14 +7,14 @@ Fluxo de Migração
 * Analisa;
 * Limpa;
 * Padroniza conforme a Metodologia LILACS.
-* * Tratamento por campo
+  * Tratamento por campo
 
 3. Deduplicação:
 * Checa a duplicidade dos registros:
-* * Gera três saídas: 
-* * * OUT1 - Duplicação na Propria base
-* * * OUT2 - Duplicação da base a ser migrada com a base que esta no FI-ADMIN
-* * * OUT_OK - Registros que estão OK para migração
+  * Gera três saídas: 
+    * OUT1 - Duplicação na Propria base
+    * OUT2 - Duplicação da base a ser migrada com a base que esta no FI-ADMIN
+    * OUT_OK - Registros que estão OK para migração
 * Trata os arquivos de saida
 * Marca os registros com o resultado da DeDuplicação
 * Separa os arquivos
