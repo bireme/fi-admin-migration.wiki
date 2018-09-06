@@ -69,3 +69,18 @@
 * **fields_scritp005.sh**
   *	cpo110
 
+**cread_master.sh**
+1. Cria o master
+
+**index_master**
+1. Inverte a base
+
+**join_fields.sh**
+1. Join dos campos alterardos
+
+**file_out.sh**
+1. Apaga os campos que foram alterados
+
+**end_analyze**
+1. Analise final
+2. Gera Relatórios
