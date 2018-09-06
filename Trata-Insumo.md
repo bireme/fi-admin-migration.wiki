@@ -26,6 +26,7 @@
 1. Executa os scripts do campos pré-selecionados
 * **fields_scritp001.sh**	
   * 	cpo002
+
 * **fields_scritp002.sh**
   *	cpo001
   *	cpo004
@@ -48,6 +49,7 @@
   *	cpo114
   *	cpo115
   *	cpo700
+
 * **fields_scritp003.sh**	
   *	cpo006
   *	cpo008
@@ -58,10 +60,12 @@
   *	cpo025
   *	cpo065
   *	cpo088
+
 * **fields_scritp004.sh**
   *	cpo009
   *	cpo030
   *	cpo113
+
 * **fields_scritp005.sh**
   *	cpo110
 
