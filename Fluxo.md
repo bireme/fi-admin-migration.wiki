@@ -1,14 +1,15 @@
-#Fluxo de Migração
-##1. Pré-processamento:
+Fluxo de Migração
+
+1. Pré-processamento:
 * Para os registros do SciELO.org e Submission.
 
-##2. Trata Insumo:
+2. Trata Insumo:
 * Analisa;
 * Limpa;
 * Padroniza conforme a Metodologia LILACS.
 * * Tratamento por campo
 
-##3. Deduplicação:
+3. Deduplicação:
 * Checa a duplicidade dos registros:
 * * Gera três saídas: 
 * * * OUT1 - Duplicação na Propria base
@@ -18,12 +19,12 @@
 * Marca os registros com o resultado da DeDuplicação
 * Separa os arquivos
 
-##4. Checa o Fonte:
+4. Checa o Fonte:
 * Verifica se os registros que vão ser migrados tem fonte no FI-ADMIN para trazer o PK da fonte.
 
-##5. Particiona ISO
-##6. Gera o Json
-##7. Teste de Inclusão I
-##8. Concatena Json
-##9. Teste de Inclusão II
-##10. Importa na Produção
+5. Particiona ISO
+6. Gera o Json
+7. Teste de Inclusão I
+8. Concatena Json
+9. Teste de Inclusão II
+10. Importa na Produção
