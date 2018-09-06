@@ -1,13 +1,13 @@
-Fluxo de Migração
+# Fluxo de Migração
 
-1. Pré-processamento:
+**1. Pré-processamento:** https://github.com/bireme/fi-admin-migration/wiki/Pr%C3%A9-Processamento
 * Para os registros do SciELO.org e Submission.
 
 2. Trata Insumo:
 * Analisa;
 * Limpa;
 * Padroniza conforme a Metodologia LILACS.
-  * Tratamento por campo
+  * Tratamento por campo# 
 
 3. Deduplicação:
 * Checa a duplicidade dos registros:
