@@ -1,5 +1,4 @@
 #Fluxo de Migração
-
 ##1. Pré-processamento:
 * Para os registros do SciELO.org e Submission.
 
